@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exército</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="container">
+        <h1>Alistamento militar</h1>
+        <form id="perguntas">
+
+            <label for="pergunta1">Digite o seu nome:</label>
+            <input type="text" id="pergunta1" placeholder="Seu nome">
+
+            <label for="pergunta2">Digite sua data de nascimento:</label>
+            <input type="date" id="pergunta2">
+
+            <label for="pergunta3">Selecione sua situação</label>
+            <select id="pergunta3">
+                <option value="sim">Eu estudo</option>
+                <option value="nao">Eu não estudo</option>
+                <option value="emp">Eu trabalho</option>
+                <option value="nada">Não faço nada da vida</option>
+            </select>
+
+        </form>
+        <button type="submit" onclick="execucao()">Enviar</button>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
